@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "PRS literature agent: a LangGraph agent for verified PubMed evidence tables"
+type: software
+authors:
+  - given-names: "Nivedita"
+    family-names: "Bhadra"
+date-released: "2026-12-11"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/BNTechie/prs-literature-agent"
+keywords:
+  - langgraph
+  - pubmed
+  - polygenic risk scores
+  - human-in-the-loop
+  - literature review

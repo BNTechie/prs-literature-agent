@@ -1,0 +1,61 @@
+{
+ "note": "Fictional records for offline mode and tests. None of these are real publications.",
+ "records": {
+  "90000001": {
+   "title": "Schizophrenia polygenic risk scores in a West African case-control sample",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. We genotyped 1,200 cases and 1,400 controls of West African ancestry. A polygenic risk score derived from a European GWAS explained a small proportion of liability (R2 = 0.012). A score built from a multi-ancestry meta-analysis performed better (R2 = 0.031). Larger African-ancestry GWAS are needed. Similar work in Asian cohorts is under way.",
+   "journal": "Fict J Psychiatr Genet",
+   "year": "2025",
+   "pmid": "90000001",
+   "doi": "10.0000/fictional.90000001"
+  },
+  "90000002": {
+   "title": "Polygenic prediction of schizophrenia in Han Chinese participants",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. In 1,500 cases and 1,550 controls of Han Chinese ancestry, the schizophrenia polygenic score from East Asian GWAS reached an AUC of 0.64. Adding European GWAS data in a cross-ancestry model raised the AUC to 0.67.",
+   "journal": "Fict Asian Psychiatry",
+   "year": "2024",
+   "pmid": "90000002",
+   "doi": "10.0000/fictional.90000002"
+  },
+  "90000003": {
+   "title": "Transferability of schizophrenia polygenic scores to Latino populations",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. We examined 900 individuals of Latino ancestry. The European-derived schizophrenia polygenic risk score was associated with case status, but the authors did not report a variance explained or AUC in the abstract.",
+   "journal": "Fict Genet Med",
+   "year": "2023",
+   "pmid": "90000003",
+   "doi": "10.0000/fictional.90000003"
+  },
+  "90000004": {
+   "title": "Polygenic risk for type 2 diabetes across ancestry groups",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. We studied a diabetes polygenic score in 5,000 adults of African, Asian and European ancestry. The score explained 4% of the variance in fasting glucose. Participants with schizophrenia were excluded.",
+   "journal": "Fict Metab Genet",
+   "year": "2022",
+   "pmid": "90000004",
+   "doi": "10.0000/fictional.90000004"
+  },
+  "90000005": {
+   "title": "Schizophrenia polygenic risk in European-ancestry first-episode psychosis",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. In 650 patients of European ancestry with first-episode psychosis, the schizophrenia polygenic risk score explained 7% of the variance in case status (R2 = 0.07).",
+   "journal": "Fict Early Interv",
+   "year": "2021",
+   "pmid": "90000005",
+   "doi": "10.0000/fictional.90000005"
+  },
+  "90000006": {
+   "title": "Cross-ancestry polygenic scores for schizophrenia in South Asian cohorts",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. Across 2,400 South Asian participants, a polygenic score combining European and South Asian GWAS explained 2.5% of liability variance (R2 = 0.025), compared with R2 = 0.014 for the European-only score.",
+   "journal": "Fict Popul Genet",
+   "year": "2026",
+   "pmid": "90000006",
+   "doi": "10.0000/fictional.90000006"
+  },
+  "90000007": {
+   "pmid": "90000007",
+   "doi": "10.0000/fictional.90000007",
+   "title": "Schizophrenia polygenic scores and obsessive-compulsive disorder in Korean adults",
+   "abstract": "FICTIONAL RECORD for testing; not a real publication. We tested whether a schizophrenia polygenic score is associated with obsessive-compulsive disorder in 800 Korean patients of East Asian ancestry and 900 controls. The schizophrenia polygenic score explained 1.2% of the variance in OCD status (R2 = 0.012).",
+   "journal": "Fict Anxiety Genet",
+   "year": "2026"
+  }
+ }
+}

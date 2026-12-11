@@ -1,0 +1,7 @@
+.runs/
+exports/
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+.env
+*.db
